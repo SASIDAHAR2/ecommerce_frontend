@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://SASIDAHAR2.github.io/ecommerce_cicd",
+  "homepage": "https://github.com/SASIDAHAR2/ecommerce_frontend.git",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -38,13 +38,13 @@
   "main": "eslint.config.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SASIDAHAR2/S220_CICD.git"
+    "url": "git+https://github.com/SASIDAHAR2/ecommerce_frontend.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/SASIDAHAR2/S220_CICD/issues"
+    "url": "https://github.com/SASIDAHAR2/ecommerce_frontend/issues"
     
 
 

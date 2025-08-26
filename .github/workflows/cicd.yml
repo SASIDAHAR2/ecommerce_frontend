@@ -2,9 +2,9 @@ name: CI/CD React App
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   pull_request:
-    branches: [master]
+    branches: [main]
 
 permissions:
   contents: write  
@@ -45,4 +45,4 @@ jobs:
           git config --global user.name "SASIDHAR2"
           git config --global user.email "sasidharpallite@gmail.com"
           npm install -g gh-pages
-          gh-pages -d dist -r https://github.com/SASIDAHAR2/ecommerce_cicd.git
+          gh-pages -d dist -r https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/SASIDAHAR2/ecommerce_frontend.git
